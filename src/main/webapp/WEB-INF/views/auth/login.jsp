@@ -102,7 +102,7 @@
                   - th:action equivalente en JSP: action con context path
                   - Método POST (nunca GET — las credenciales no deben ir en la URL)
             --%>
-            <form action="${pageContext.request.contextPath}/auth/login" method="post">
+            <form action="${pageContext.request.contextPath}/auth/do-login" method="post">
                 <%-- Token CSRF — OBLIGATORIO en todos los formularios POST --%>
                 <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}">
 
